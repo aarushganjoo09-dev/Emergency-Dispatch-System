@@ -1,0 +1,4 @@
+MedicalIncident,M1,Road accident,20.0,4,OPEN,2,1
+FireIncident,F1I,Building fire,15.0,3,OPEN
+InfrastructureIncident,I1,Power failure,10.0,2,OPEN
+SearchIncident,S1,Missing person,20.0,3,OPEN
